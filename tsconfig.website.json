@@ -1,0 +1,16 @@
+{
+  "extends": "@vue/tsconfig/tsconfig.dom.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.website.tsbuildinfo",
+    "types": ["vite/client"],
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["packages/website/src/*"],
+      "@client/*": ["packages/client/src/*"]
+    },
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "files": []
+}
